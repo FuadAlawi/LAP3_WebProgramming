@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAU Logo Preview</title>
+    <style>
+        body {
+            background-color: #e6f2ff;
+            margin: 0;
+            padding: 20px;
+            font-family: Arial, sans-serif;
+        }
+
+        .image-preview img {
+            border-top: 30px solid skyblue;
+            border-right: 30px solid lightpink;
+            border-bottom: 30px solid lightgreen;
+            border-left: 30px solid #ffefd5;
+            display: block;
+            max-width: 100%;
+            height: auto;
+        }
+
+        p > span { color: red; }
+        #header span { color: pink; }
+        span { color: green; }
+        #header *:last-child { color: orange; }
+        #header span:first-child:hover { color: blue; }
+
+        table {
+            margin-top: 30px;
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 600px;
+            font-family: Arial, sans-serif;
+        }
+        td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+        }
+        .color-pink { color: pink; }
+        .color-blue { color: blue; }
+        .color-orange { color: orange; }
+        .color-red { color: red; }
+    </style>
+</head>
+<body>
+
+    <div class="image-preview">
+        <img src="https://media.globaladmissions.com/media/school_logos/KAU_logo.jpg?width=256&quality=85&auto_optimize=medium" alt="King Abdulaziz University Logo">
+    </div>
+
+    <div id="header">
+        <span class="myclass1">Every</span>
+        <span class="myclass2">one can</span>
+        <span class="myclass3">success.</span>
+    </div>
+    <p> One machine can do the work of fifty ordinary men.
+        <span class="myclass4">No machine can do the work of one extraordinary man.</span>
+    </p>
+
+    <table>
+        <tbody>
+            <tr>
+                <td><code>span.myclass1</code></td>
+                <td class="color-pink">pink</td>
+                <td class="color-blue">blue</td>
+            </tr>
+            <tr>
+                <td><code>span.myclass2</code></td>
+                <td class="color-pink">pink</td>
+                <td class="color-pink">pink</td>
+            </tr>
+            <tr>
+                <td><code>span.myclass3</code></td>
+                <td class="color-orange">orange</td>
+                <td class="color-orange">orange</td>
+            </tr>
+            <tr>
+                <td><code>span.myclass4</code></td>
+                <td class="color-red">red</td>
+                <td class="color-red">red</td>
+            </tr>
+        </tbody>
+    </table>
+
+</body>
+</html>
